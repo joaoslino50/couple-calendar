@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f0c29;
+  --foreground: #f1f5f9;
+  --theme-primary: #3b82f6;
+  /* Default Blue */
+  --theme-primary-hover: #2563eb;
+  --theme-primary-light: #eff6ff;
+  --theme-accent: #60a5fa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-theme-primary: var(--theme-primary);
+  --color-theme-primary-hover: var(--theme-primary-hover);
+  --color-theme-primary-light: var(--theme-primary-light);
+  --color-theme-accent: var(--theme-accent);
+}
+
+.theme-pink {
+  --theme-primary: #ec4899;
+  --theme-primary-hover: #db2777;
+  --theme-primary-light: #fdf2f8;
+  --theme-accent: #f472b6;
+}
+
+.theme-blue {
+  --theme-primary: #3b82f6;
+  --theme-primary-hover: #2563eb;
+  --theme-primary-light: #eff6ff;
+  --theme-accent: #60a5fa;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 40%, #16213e 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  min-height: 100vh;
+}
+
+/* ── react-big-calendar dark overrides ── */
+.rbc-calendar {
+  font-family: var(--font-geist-sans);
+  color: rgba(255, 255, 255, 0.85);
+  background: transparent;
+}
+
+.rbc-toolbar {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rbc-toolbar button {
+  color: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 6px 14px;
+  transition: all 0.15s;
+}
+
+.rbc-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.rbc-toolbar button.rbc-active,
+.rbc-toolbar button.rbc-active:hover {
+  background: var(--theme-primary) !important;
+  color: #fff !important;
+  border-color: var(--theme-primary) !important;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.rbc-toolbar .rbc-toolbar-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.rbc-month-view,
+.rbc-time-view,
+.rbc-agenda-view {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.rbc-header {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+  padding: 10px 0;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.rbc-header+.rbc-header {
+  border-left: 1px solid rgba(255, 255, 255, 0.07) !important;
+}
+
+.rbc-day-bg+.rbc-day-bg {
+  border-left: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.rbc-month-row+.rbc-month-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.rbc-off-range-bg {
+  background: rgba(0, 0, 0, 0.18) !important;
+}
+
+.rbc-off-range .rbc-date-cell button {
+  color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.rbc-date-cell {
+  padding: 4px 6px;
+}
+
+.rbc-date-cell button {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+}
+
+.rbc-now .rbc-date-cell button {
+  color: var(--theme-primary);
+  font-weight: 700;
+}
+
+.rbc-today {
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+/* Hide default toolbar — we use a custom one */
+.rbc-toolbar {
+  display: none !important;
+}
+
+.rbc-event {
+  border: none !important;
+  border-radius: 6px !important;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+}
+
+.rbc-month-row {
+  min-height: 90px !important;
+}
+
+.rbc-date-cell {
+  padding: 6px 8px;
+}
+
+
+.rbc-show-more {
+  color: var(--theme-primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: transparent;
+}
+
+.rbc-time-header-content,
+.rbc-time-content {
+  border-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+.rbc-timeslot-group {
+  border-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.rbc-time-slot {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.7rem;
+}
+
+.rbc-current-time-indicator {
+  background-color: var(--theme-primary);
+}

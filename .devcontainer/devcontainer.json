@@ -1,0 +1,21 @@
+{
+  "name": "Couple Calendar App",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/app",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "supabase.supabase"
+      ]
+    }
+  },
+  "remoteUser": "node",
+  "postCreateCommand": "npm install -g npm@latest && echo 'Ready to create a Next.js app!'"
+}
